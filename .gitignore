@@ -1,0 +1,65 @@
+# Keil MDK-ARM
+*.uvguix.*
+*.uvoptx
+*.bak
+*.dep
+*.d
+*.o
+*.crf
+*.lst
+*.map
+*.hex
+*.axf
+*.bin
+*.htm
+*.lnp
+*.sct~
+*.scr
+*.build_log.htm
+*.__i
+*._ia
+*.dbgconf
+*.tra
+*.iex
+*.fed
+Listings/
+Objects/
+DebugConfig/
+RTE/
+
+# User-specific files
+*.user
+*.suo
+*.sln.docstates
+.vs/
+
+# AT32 Firmware Library (待添加)
+# Libraries/AT32F4xx_StdPeriph_Driver/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
